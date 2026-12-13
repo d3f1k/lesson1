@@ -1,2 +1,2 @@
 file-must-be-ignored.txt
-*.cpp
+copy*.cpp
